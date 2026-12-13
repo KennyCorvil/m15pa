@@ -1,6 +1,6 @@
 // BookController.java
-// D. Singletary
-// 11/20/24
+// Kenny Corvil
+// 12/13/26
 // Book controller component in MVC example
 
 package edu.cop3330c.bookmanager;
